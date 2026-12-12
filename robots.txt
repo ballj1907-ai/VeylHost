@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ballj1907-ai.github.io/VeylHost/sitemap.xml
